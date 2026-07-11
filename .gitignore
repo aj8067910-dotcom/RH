@@ -1,0 +1,6 @@
+perfil.json
+saida/
+__pycache__/
+*.pyc
+.venv/
+venv/

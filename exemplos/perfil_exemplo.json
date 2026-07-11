@@ -1,0 +1,57 @@
+{
+  "nome": "Juliana Ferreira Santos",
+  "email": "juliana.santos@email.com",
+  "telefone": "(31) 98765-4321",
+  "localizacao": "Belo Horizonte, MG",
+  "titulo_desejado": "Desenvolvedora Python Pleno",
+  "anos_experiencia": 4,
+  "habilidades": [
+    "Python",
+    "Django",
+    "FastAPI",
+    "PostgreSQL",
+    "Docker",
+    "Git",
+    "AWS",
+    "Testes automatizados"
+  ],
+  "idiomas": [
+    "Português (nativo)",
+    "Inglês (avançado)",
+    "Espanhol (intermediário)"
+  ],
+  "experiencias": [
+    {
+      "empresa": "TechNova Soluções",
+      "cargo": "Desenvolvedora Backend Pleno",
+      "periodo": "mar/2022 - atual",
+      "descricao": "Desenvolvimento e manutenção de APIs REST em Python/Django para uma plataforma de e-commerce com mais de 500 mil usuários ativos. Liderei a migração de um monólito para microsserviços, reduzindo o tempo médio de deploy em 40%. Implementei testes automatizados que aumentaram a cobertura de código de 45% para 85%."
+    },
+    {
+      "empresa": "DataFlux Analytics",
+      "cargo": "Desenvolvedora Backend Júnior",
+      "periodo": "jan/2020 - fev/2022",
+      "descricao": "Construção de pipelines de dados e APIs internas usando Python e PostgreSQL. Participei da containerização dos serviços com Docker, facilitando o deploy em ambientes de desenvolvimento e produção."
+    }
+  ],
+  "formacao": [
+    {
+      "curso": "Bacharelado em Ciência da Computação",
+      "instituicao": "Universidade Federal de Minas Gerais (UFMG)",
+      "ano": "2019"
+    },
+    {
+      "curso": "Pós-graduação em Engenharia de Software",
+      "instituicao": "PUC Minas",
+      "ano": "2023"
+    }
+  ],
+  "objetivo": "Desenvolvedora Python com 4 anos de experiência em back-end, especializada em APIs REST, arquitetura de microsserviços e boas práticas de testes. Busco uma posição pleno/sênior em um time que valorize qualidade de código e colaboração.",
+  "pretensao_remota": true,
+  "palavras_chave_busca": [
+    "Python developer",
+    "backend",
+    "Django",
+    "FastAPI"
+  ]
+}

@@ -1,0 +1,8 @@
+# Dependência obrigatória: usada para buscar vagas nas APIs públicas.
+requests>=2.31
+
+# Dependência OPCIONAL: só é necessária se você quiser usar a API da
+# Anthropic (Claude) para gerar currículos/cartas/e-mails com qualidade
+# superior. Sem ela (ou sem ANTHROPIC_API_KEY configurada), a ferramenta
+# funciona normalmente usando geração por template.
+anthropic>=0.40
